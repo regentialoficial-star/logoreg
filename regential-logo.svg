@@ -1,0 +1,20 @@
+<svg viewBox="0 0 32 32" width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="r-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#A9BCDD"/>
+      <stop offset="100%" stop-color="#5B7099"/>
+    </linearGradient>
+    <linearGradient id="r-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#5B7099" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square border -->
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="none" stroke="url(#r-border)" stroke-width="1.5"/>
+  <!-- Corner brackets -->
+  <path d="M 4 1 L 1 1 L 1 4 M 28 1 L 31 1 L 31 4 M 4 31 L 1 31 L 1 28 M 28 31 L 31 31 L 31 28"
+        stroke="#22D3EE" stroke-width="1.2" fill="none" opacity="0.85"/>
+  <!-- R lettermark -->
+  <path d="M10 22V10h7a3.5 3.5 0 0 1 0 7h-3l5 5h-3.5l-4.5-5v5z" fill="url(#r-grad)"/>
+</svg>
